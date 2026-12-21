@@ -1,0 +1,56 @@
+YOUTUBE-TEXTE: WIE TIEF IST DAS MEER WIRKLICH?
+==============================================
+
+TITEL (Empfehlung zuerst)
+1. Wie tief ist das Meer WIRKLICH? (Tauchfahrt bis 10.935 m)
+2. Was liegt am tiefsten Punkt der Erde? (10.935 m unter dem Meer)
+3. 10.935 Meter nach unten: Was dich in jeder Tiefe erwartet
+
+BESCHREIBUNG
+------------
+Unter diesem Boot liegen fast elf Kilometer Wasser. Wir tauchen Meter für Meter hinab: vorbei am Weltrekord im Gerätetauchen, an leuchtenden Tieren, an der Titanic und am tiefsten je gefilmten Fisch, bis zum Grund des Marianengrabens. Und dort wartet etwas, das niemals dort hätte sein dürfen.
+
+Welche Tiefe hat dich am meisten überrascht? Schreib es in die Kommentare.
+
+KAPITEL
+0:00 Elf Kilometer Wasser
+0:26 0 m: Die erste Farbe verschwindet
+0:48 200 m: Die Dämmerung beginnt
+1:08 828 m: Der Burj Khalifa unter Wasser
+1:21 1.000 m: Das Licht geht aus
+1:45 2.992 m: Rekord mit einem Atemzug
+1:58 3.800 m: Die Titanic
+2:21 5.000 m: Hier schneit es
+2:40 6.000 m: Das Reich des Hades
+2:56 8.336 m: Der tiefste gefilmte Fisch
+3:17 Der Mount Everest im Graben
+3:29 10.935 m: Der Grund
+3:55 Was hier unten liegt
+4:13 Was wir noch nicht gesehen haben
+
+QUELLEN
+Tiefe Challengertief, 10.935 m (± 6 m): Greenaway et al. 2021, Deep-Sea Research I, https://repository.library.noaa.gov/view/noaa/33477
+Lichtzonen: NOAA, https://oceanservice.noaa.gov/facts/light_travel.html
+Rotes Licht unter Wasser: NOAA, https://oceanexplorer.noaa.gov/facts/red-color.html
+Tauchrekord Ahmed Gabr: Guinness World Records, https://www.guinnessworldrecords.com/world-records/deepest-scuba-dive-male
+Leuchtende Tiere: Martini & Haddock 2017, Scientific Reports, https://doi.org/10.1038/srep45750
+Cuvier-Schnabelwal, 2.992 m: Schorr et al. 2014, PLoS ONE, https://pubmed.ncbi.nlm.nih.gov/24670984/
+Durchschnittstiefe, 3.682 m: NOAA, https://oceanexplorer.noaa.gov/facts/ocean-depth.html
+Titanic: NOAA, https://sanctuaries.noaa.gov/maritime/titanic/past_expeditions.html
+Hadal: Woods Hole Oceanographic Institution, https://www.whoi.edu/know-your-ocean/ocean-topics/seafloor-below/ocean-trenches/
+Tiefster gefilmter Fisch, 8.336 m: Natural History Museum, https://nhm.ac.uk/discover/news/2023/april/deepest-ever-fish-filmed-depth-8336-metres.html
+Trieste 1960: Naval History and Heritage Command, https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html
+Plastiktüte, 10.898 m: Chiba et al. 2018, Marine Policy 96; UNEP, https://www.unep.org/news-and-stories/story/single-use-plastic-has-reached-worlds-deepest-ocean-trench
+Gesehener Tiefseeboden: Bell et al. 2025, Science Advances, https://www.eurekalert.org/news-releases/1082535
+
+Sprecherstimme, Musik und Geräusche wurden mit KI erzeugt (ElevenLabs). Animationen: eigene Motion Graphics.
+
+TAGS
+wie tief ist das meer, marianengraben, challengertief, tiefsee, ozean, tiefseetiere, titanic tiefe, tiefster punkt der erde, meer doku, mitternachtszone, biolumineszenz, schnabelwal, hadal, trieste, plastik im meer, wissen, doku deutsch, motion graphics
+
+HINWEISE ZUM HOCHLADEN
+- Sprache des Videos: Deutsch. Untertitel: untertitel-de.srt hochladen.
+- Abspann: Ab 4:33 sind rechts zwei Flächen für Videos und in der Mitte ein Kreis für den Abo-Button frei. Elemente im YouTube-Editor genau darauf legen.
+- Kategorie: Bildung.
+- Lizenz vor einer Monetarisierung prüfen: Ob ElevenLabs-Stimme und -Musik kommerziell genutzt werden dürfen, hängt vom Tarif des Kontos ab.
+- Vereinfachungen im Video: Der tiefste Fisch wurde im Izu-Ogasawara-Graben gefilmt, nicht im Marianengraben (steht im Bild). Druckwerte im Bild sind gerundet.
