@@ -292,7 +292,7 @@ function render(t) {
   scene9(t); particles(t, true); scene1over(t); title(t); scene4(t); scene11(t); crack(t);
   if (t < T.end0) { const vg = ctx.createRadialGradient(W / 2, H / 2, 520, W / 2, H / 2, 1180); vg.addColorStop(0, 'rgba(0,4,10,0)'); vg.addColorStop(1, `rgba(0,4,10,${.18 + .3 * seg(D, 100, 1500)})`); ctx.fillStyle = vg; ctx.fillRect(0, 0, W, H); }
   const q = later; later = null; q.forEach(f => f()); hud(t); scene14(t); endcard(t);
-  const n = Math.floor(t * 30), gx = (n * 173) % 512, gy = (n * 311) % 512; ctx.globalCompositeOperation = 'overlay'; for (let x = -gx; x < W; x += 512) for (let y = -gy; y < H; y += 512) ctx.drawImage(grain, x, y); ctx.globalCompositeOperation = 'source-over';
+  const n = Math.floor(t * 30), gx = (n * 173) % 512, gy = (n * 311) % 512; ctx.globalCompositeOperation = 'overlay'; if (!location.search.includes('ohnekorn')) for (let x = -gx; x < W; x += 512) for (let y = -gy; y < H; y += 512) ctx.drawImage(grain, x, y); ctx.globalCompositeOperation = 'source-over';
   const fo = 1 - seg(t, 0, .35) + io(seg(t, TL.total - 1.1, TL.total - .1)); if (fo > 0) { ctx.fillStyle = `rgba(0,0,0,${clamp(fo)})`; ctx.fillRect(0, 0, W, H); }
 }
 window.ready = Promise.all(['700 40px "BC"', '600 40px "BC"', '500 40px "BC"', '500 40px "BB"', '600 40px "BB"'].map(f => document.fonts.load(f, 'Äß0'))).then(() => true);
