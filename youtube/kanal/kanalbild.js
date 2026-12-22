@@ -1,0 +1,1 @@
+{ const g = ctx.createLinearGradient(0, 0, 0, 800); g.addColorStop(0, '#2bb7bd'); g.addColorStop(1, '#0a4a78'); ctx.fillStyle = g; ctx.fillRect(0, 0, 800, 800); ell(ctx, 400, 408, 330, 330, 0, '#ffae2b'); ell(ctx, 400, 408, 330, 330); put(ctx, 400, 408, 4.3, 0, pilot); }

@@ -1,0 +1,50 @@
+YOUTUBE-TEXTE: FOLGE 2, WAS LIEGT UNTER DEINEN FÜSSEN?
+======================================================
+
+TITEL (Empfehlung zuerst)
+1. Was liegt unter deinen Füßen? (Reise zum Mittelpunkt der Erde)
+2. An diesem Ort wiegst du 0 kg (und er ist direkt unter dir)
+3. 6.371 km nach unten: So sieht die Erde von innen aus
+
+BESCHREIBUNG
+------------
+Direkt unter deinen Füßen gibt es einen Ort, an dem du nichts wiegst. Wir bohren uns hin: vorbei am Teufelswurm, durch die tiefste Mine der Welt, durch Gestein voller Wasser und einen Ozean aus flüssigem Eisen, bis zum Mittelpunkt der Erde.
+
+Was hat dich mehr überrascht: der Teufelswurm oder das Wasser im Stein? Schreib es in die Kommentare.
+
+KAPITEL
+0:00 Der Ort, an dem du nichts wiegst
+0:20 1,3 km: Der Teufelswurm
+0:39 4 km: Die tiefste Mine der Welt
+0:58 12 km: Das tiefste Loch der Menschheit
+1:21 30 km: Die Eierschale
+1:32 Der Erdmantel ist keine Lava
+1:53 600 km: Wasser im Stein
+2:11 2.900 km: Ein Ozean aus Eisen
+2:30 5.150 km: Heiß und trotzdem fest
+2:48 6.371 km: Der Mittelpunkt der Erde
+3:09 Woher wir das alles wissen
+
+QUELLEN
+Teufelswurm: Borgonie et al. 2011, Nature, https://www.nature.com/articles/nature09974
+Tiefste Höhle: Guinness World Records, https://www.guinnessworldrecords.com/world-records/deepest-cave/
+Tiefste Mine: Guinness World Records, https://www.guinnessworldrecords.com/world-records/66169-deepest-mine
+Kühlung mit Eis und Felstemperatur: Howden, https://files.chartindustries.com/Howden_MineCooling_Case_Mponeng.pdf
+Kola-Bohrung: https://www.guinnessworldrecords.com/world-records/66177-deepest-penetration-into-the-earths-crust und https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole
+Aufbau der Erde: USGS, https://pubs.usgs.gov/gip/dynamic/inside.html
+Diamanten: GIA, https://www.gia.edu/gia-news-research/features-superdeep-diamonds
+Wasser im Erdmantel: Pearson et al. 2014, Nature, https://doi.org/10.1038/nature13080
+Magnetfeld: USGS, https://www.usgs.gov/faqs/how-does-earths-core-generate-magnetic-field
+Temperatur und Druck am inneren Kern: ESRF 2013, https://www.esrf.fr/news/general/Earth-Center-Hotter
+Schwerkraft im Mittelpunkt: University of Illinois, https://van.physics.illinois.edu/ask/listing/198
+
+Sprecherstimme, Musik und Geräusche wurden mit KI erzeugt (ElevenLabs). Animationen: eigene Motion Graphics.
+
+TAGS
+mittelpunkt der erde, erdkern, erdmantel, aufbau der erde, kola bohrung, tiefstes loch der welt, teufelswurm, tiefste mine der welt, magnetfeld der erde, geologie, wissen, doku deutsch, erklärvideo, motion graphics
+
+HINWEISE ZUM HOCHLADEN
+- Sprache: Deutsch. Untertitel: untertitel-de.srt.
+- Abspann: Ab 3:28 sind zwei Flächen für Videos und ein Kreis für den Abo-Button frei.
+- Kategorie: Bildung.
+- Vereinfachungen: Schichtgrenzen und Temperaturen sind gerundete Forschungswerte. Die Tiefe der Kruste schwankt stark. Wie viel Wasser im Mantel steckt, ist umstritten (steht im Bild). Guinness nennt für den Grund der Kola-Bohrung rund 210 °C, die meisten anderen Quellen rund 180 °C.

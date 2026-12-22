@@ -1,0 +1,47 @@
+YOUTUBE-TEXTE: FOLGE 3, WO HÖRT DIE ERDE AUF?
+=============================================
+
+TITEL (Empfehlung zuerst)
+1. Wo hört die Erde auf? (Weiter draußen, als du denkst)
+2. Noch nie hat ein Mensch die Atmosphäre der Erde verlassen
+3. Das Weltall ist nur 1 Stunde entfernt. Oder doch nicht?
+
+BESCHREIBUNG
+------------
+Mit dem Auto wärst du in einer Stunde im Weltall. Aber wo hört die Erde wirklich auf? Wir steigen auf: vorbei an der höchsten Siedlung der Welt, am Mount Everest, an kochendem Wasser bei 37 Grad und an der Raumstation, bis zum Mond und noch weiter. Und am Ende wartet eine Antwort, mit der kaum jemand rechnet.
+
+Wo würdest du die Grenze ziehen? Schreib es in die Kommentare.
+
+KAPITEL
+0:00 Eine Stunde bis ins Weltall
+0:21 0 m: Zehn Tonnen Luft
+0:40 8.849 m: Everest und der höchste Vogel
+1:00 19 km: Wasser kocht bei 37 °C
+1:13 41 km: Der Sprung aus der Stratosphäre
+1:31 80 km: Wo Sternschnuppen verglühen
+1:45 100 km: Willkommen im Weltall?
+2:03 400 km: Die Raumstation
+2:23 384.000 km: Der Mond und die Überraschung
+2:46 Wo hört die Erde auf?
+
+QUELLEN
+Höchste Siedlung: Guinness World Records, https://www.guinnessworldrecords.com/world-records/546893-highest-altitude-permanent-human-settlement
+Halbe Luftmasse bei rund 5,5 km: National Weather Service, https://forecast.weather.gov/glossary.php?word=h
+Höchster Vogelflug: Guinness World Records, https://www.guinnessworldrecords.com/world-records/70927-highest-flying-birds
+Armstrong-Grenze: Guinness World Records, https://guinnessworldrecords.com/world-records/448075-highest-survivable-altitude-by-a-human-in-an-unpressurised-environment
+Sprung von Alan Eustace: Guinness World Records, https://www.guinnessworldrecords.com/world-records/107938-highest-freefall-parachute-jump
+Mesosphäre und Sternschnuppen: NASA, https://science.nasa.gov/earth/earth-atmosphere/earths-atmosphere-a-multi-layered-cake/ und https://science.nasa.gov/solar-system/meteors-meteorites/facts/
+Kármán-Linie: https://www.space.com/karman-line-where-does-space-begin
+Raumstation: DLR, https://www.dlr.de/en/images/sites/international-space-station-iss
+Geokorona bis 630.000 km: ESA 2019, https://www.esa.int/Our_Activities/Space_Science/Earth_s_atmosphere_stretches_out_to_the_Moon_and_beyond
+
+Sprecherstimme, Musik und Geräusche wurden mit KI erzeugt (ElevenLabs). Animationen: eigene Motion Graphics.
+
+TAGS
+wo beginnt das weltall, kármán linie, atmosphäre, mount everest, stratosphäre, stratosphärensprung, alan eustace, iss, raumstation, mond, geokorona, sternschnuppen, weltall doku, wissen, doku deutsch, erklärvideo, motion graphics
+
+HINWEISE ZUM HOCHLADEN
+- Sprache: Deutsch. Untertitel: untertitel-de.srt.
+- Abspann: Ab 2:59 sind zwei Flächen für Videos und ein Kreis für den Abo-Button frei.
+- Kategorie: Bildung.
+- Vereinfachungen: "Noch nie die Atmosphäre verlassen" bezieht sich auf die Geokorona, eine extrem dünne Wasserstoffhülle. Der Druck im Bild ist ein gerundeter Rechenwert.

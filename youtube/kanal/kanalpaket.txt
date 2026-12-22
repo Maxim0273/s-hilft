@@ -1,0 +1,68 @@
+KANALPAKET: METER FÜR METER
+===========================
+
+KANALNAME (Empfehlung)
+Meter für Meter
+
+Warum: Jede Folge ist eine Reise entlang einer Skala, mit laufendem Zähler. Der Name erklärt das Format sofort und kommt in Folge 1 als Idee schon vor.
+
+HANDLE (der Reihe nach probieren, welcher frei ist)
+@meterfuermeter
+@meterfuermeter_doku
+@meterfuermeterwissen
+
+ERSATZNAMEN, falls der Name vergeben ist
+Bis zum Grund
+Kilometer Null
+Wie weit noch?
+
+KANALBESCHREIBUNG
+-----------------
+Wie tief ist das Meer? Was liegt unter deinen Füßen? Und wo hört die Erde eigentlich auf?
+
+Bei Meter für Meter reisen wir dorthin, wo fast niemand hinkommt. In einer kleinen gelben Kapsel, mit laufendem Zähler, von null bis ganz ans Ende. Unterwegs triffst du auf Rekorde, seltsame Tiere und Fakten, die man kaum glauben mag. Alle Zahlen sind belegt, die Quellen stehen unter jedem Video.
+
+Neue Reisen gibt es regelmäßig. Steig ein.
+
+Sprecherstimme, Musik und Geräusche entstehen mit KI, die Animationen sind eigene Motion Graphics.
+
+KURZBESCHREIBUNG (150 Zeichen, für andere Profile)
+Reisen vom Meeresgrund bis hinter den Mond. Animierte Wissensvideos mit laufendem Zähler. Alle Quellen unter dem Video.
+
+KANAL-KEYWORDS
+wissen, doku, erklärvideo, wissenschaft, tiefsee, weltall, erde, geografie, animation, motion graphics, fakten, rekorde
+
+PLAYLIST
+Name: Meter für Meter: Alle Reisen
+Beschreibung: Jede Folge eine Reise entlang einer Skala. Vom Meeresgrund über den Erdmittelpunkt bis hinter den Mond.
+
+AUFBAU JEDER FOLGE (damit die Reihe wiedererkennbar bleibt)
+1. Aufhänger in den ersten 20 Sekunden, mit einem Versprechen für das Ende
+2. Große Titelfrage
+3. Reise mit Zähler links oben und maßstäblicher Skala rechts
+4. Überraschung am Ziel
+5. Frage für die Kommentare und Abspann mit zwei Videoflächen
+
+VERÖFFENTLICHUNG
+Folge 1: Wie tief ist das Meer wirklich?
+Folge 2: Was liegt unter deinen Füßen?
+Folge 3: Wo hört die Erde auf?
+Vorschlag: nicht alle drei auf einmal, sondern mit ein bis zwei Tagen Abstand. Dann im Abspann jeweils die nächste Folge verlinken.
+
+IDEEN FÜR WEITERE FOLGEN
+- Wie klein ist klein? Vom Sandkorn bis zum Atomkern
+- Wie heiß geht es? Vom Gefrierpunkt bis zum Inneren der Sonne
+- Wie laut ist laut? Vom Blätterrauschen bis zum Vulkanausbruch
+- Wie schnell ist schnell? Von der Schnecke bis zum Licht
+- Wie alt ist alt? Vom Baum bis zum Urknall
+
+BILDER
+kanalbild.png  Profilbild, 800 x 800
+banner.jpg     Kanalbanner, 2560 x 1440, Name liegt im Bereich, der auf jedem Gerät sichtbar ist
+
+ERSTE SCHRITTE BEIM ANLEGEN
+1. YouTube Studio öffnen und den Kanal anlegen, Name und Handle eintragen
+2. Profilbild und Banner hochladen, Beschreibung einfügen
+3. Playlist anlegen
+4. Folge 1 hochladen, Thumbnail, Untertitel und Texte aus dem Ordner verwenden
+5. "Nicht speziell für Kinder" auswählen
