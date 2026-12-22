@@ -1,6 +1,6 @@
 # Wie tief ist das Meer wirklich?
 
-Motion-Graphics-Video (1920x1080, 30 fps, 4:45 min), komplett aus Code gerendert.
+Folge 1 der Reihe "Meter für Meter". Motion-Graphics-Video (1920x1080, 30 fps, 4:45 min), komplett aus Code gerendert.
 Video, Sprache, Musik und Effekte liegen nicht im Repo, sondern in Google Drive bzw. ElevenLabs.
 
 - `publish/`: Thumbnail, Untertitel, YouTube-Texte mit Quellen
