@@ -1,49 +1,174 @@
-SHORTS: METER FÜR METER
-=======================
-Format 1080 x 1920, Untertitel sind eingebrannt. Bei jedem Short unten "Ähnliches Video" auf die ganze Folge verlinken.
-
-1  1-was-liegt-am-tiefsten-punkt.mp4 (0:43, aus Folge 1)
-   Titel: Das liegt am tiefsten Punkt der Erde #shorts
-2  2-teufelswurm.mp4 (0:18, aus Folge 2)
-   Titel: Dieser Wurm lebt 1,3 km unter der Erde #shorts
-3  3-hier-wiegst-du-nichts.mp4 (0:38, aus Folge 2)
-   Titel: An diesem Ort wiegst du 0 kg #shorts
-4  4-wasser-kocht-bei-37-grad.mp4 (0:13, aus Folge 3)
-   Titel: Hier kocht Wasser bei 37 °C #shorts
-5  5-niemand-hat-die-atmosphaere-verlassen.mp4 (0:22, aus Folge 3)
-   Titel: Noch nie hat ein Mensch die Atmosphäre verlassen #shorts
-6  6-tiefstes-loch-der-welt.mp4 (0:22, aus Folge 2)
-   Titel: Das tiefste Loch der Menschheit #shorts
-7  7-leuchtende-tiefsee.mp4 (0:22, aus Folge 1)
-   Titel: 3 von 4 Tieren leuchten hier unten #shorts
-8  8-sprung-aus-41-km.mp4 (0:16, aus Folge 3)
-   Titel: Er sprang aus 41 km Höhe #shorts
-
-BESCHREIBUNG FÜR ALLE
-Die ganze Reise findest du auf dem Kanal: Meter für Meter. Quellen stehen unter der ganzen Folge.
-Stimme, Musik und Geräusche mit KI erzeugt (ElevenLabs), Animationen sind eigene Motion Graphics.
-#wissen #fakten #doku
-
-VORSCHLAG
-Ein Short pro Tag, zuerst 1, dann 3 und 5. Kurze Clips bringen neue Zuschauer, die ganzen Folgen halten sie.
-
-
-LANGES VIDEO: ALLE DREI REISEN (11:02)
+SHORTS: METER FÜR METER (NEUE FASSUNG)
 ======================================
-Datei: alle-drei-reisen.mp4
-Titel: 11 Minuten, die dein Bild der Erde verändern (Tiefsee, Erdkern, Weltall)
-Beschreibung: Drei Reisen in einem Video: hinab zum tiefsten Punkt des Meeres, weiter bis zum Mittelpunkt der Erde und hinaus bis hinter den Mond.
+9 Shorts, 1080 x 1920, Untertitel eingebrannt. Bei jedem Short auf YouTube unter "Ähnliches Video" die ganze Folge verlinken.
+Titel und Beschreibung einfach kopieren. Datum ist ein Vorschlag, immer 18 Uhr.
 
-KAPITEL
-0:00 Wie tief ist das Meer wirklich?
-2:21 Meeresschnee und der tiefste Fisch
-3:29 Der Grund des Marianengrabens
-4:28 Was liegt unter deinen Füßen?
-5:26 Das tiefste Loch der Menschheit
-7:16 Der Mittelpunkt der Erde
-7:50 Wo hört die Erde auf?
-9:35 Willkommen im Weltall?
-10:13 Der Mond und die Überraschung
 
-Quellen: siehe die Texte der drei einzelnen Folgen.
-Hinweis: Am besten erst einige Wochen nach den Einzelfolgen hochladen, sonst nehmen sie sich gegenseitig Zuschauer weg.
+24.12.  1-was-liegt-am-tiefsten-punkt.mp4  (39 Sekunden)
+--------------------------------------
+TITEL
+Das liegt am tiefsten Punkt der Erde
+
+BESCHREIBUNG
+10.935 Meter unter dem Meer, wo kaum ein Mensch je war. Etwas von uns war trotzdem schon da.
+
+Die ganze Reise: "Wie tief ist das Meer wirklich?" auf dem Kanal Meter für Meter. Dort stehen auch alle Quellen.
+#tiefsee #marianengraben #wissen #shorts
+
+ERSTER KOMMENTAR (anpinnen)
+Hättest du damit gerechnet?
+
+VERLINKEN MIT
+Folge 1: Wie tief ist das Meer wirklich?
+
+
+25.12.  3-hier-wiegst-du-nichts.mp4  (19 Sekunden)
+--------------------------------------
+TITEL
+An diesem Ort wiegst du 0 kg
+
+BESCHREIBUNG
+Im Mittelpunkt der Erde zieht die ganze Erde an dir, aber aus allen Richtungen gleich stark. Das Ergebnis: Du schwebst.
+
+Die ganze Reise: "Was liegt unter deinen Füßen?" auf dem Kanal Meter für Meter. Dort stehen auch alle Quellen.
+#physik #erde #wissen #shorts
+
+ERSTER KOMMENTAR (anpinnen)
+Würdest du es ausprobieren?
+
+VERLINKEN MIT
+Folge 2: Was liegt unter deinen Füßen?
+
+
+26.12.  5-niemand-hat-die-atmosphaere-verlassen.mp4  (22 Sekunden)
+--------------------------------------
+TITEL
+Noch nie hat ein Mensch die Atmosphäre verlassen
+
+BESCHREIBUNG
+Nicht einmal auf dem Mond. Ein hauchdünner Schleier aus Wasserstoff reicht bis zu 630.000 Kilometer weit hinaus.
+
+Die ganze Reise: "Wo hört die Erde auf?" auf dem Kanal Meter für Meter. Dort stehen auch alle Quellen.
+#weltraum #mond #wissen #shorts
+
+ERSTER KOMMENTAR (anpinnen)
+Zählt das für dich noch als Atmosphäre?
+
+VERLINKEN MIT
+Folge 3: Wo hört die Erde auf?
+
+
+27.12.  2-teufelswurm.mp4  (14 Sekunden)
+--------------------------------------
+TITEL
+Dieser Wurm ist nach dem Teufel benannt
+
+BESCHREIBUNG
+Halicephalobus mephisto ist nur einen halben Millimeter lang und lebt 1,3 Kilometer unter der Erde, gefunden in einer Goldmine in Südafrika.
+
+Die ganze Reise: "Was liegt unter deinen Füßen?" auf dem Kanal Meter für Meter. Dort stehen auch alle Quellen.
+#tiere #biologie #wissen #shorts
+
+ERSTER KOMMENTAR (anpinnen)
+Wie hättest du ihn genannt?
+
+VERLINKEN MIT
+Folge 2: Was liegt unter deinen Füßen?
+
+
+28.12.  9-warum-der-erdkern-fest-ist.mp4  (17 Sekunden)
+--------------------------------------
+TITEL
+6.000 Grad heiß und trotzdem fest
+
+BESCHREIBUNG
+Der innere Erdkern müsste längst geschmolzen sein. Warum er fest bleibt: über drei Millionen Mal so viel Druck wie an der Oberfläche.
+
+Die ganze Reise: "Was liegt unter deinen Füßen?" auf dem Kanal Meter für Meter. Dort stehen auch alle Quellen.
+#physik #erde #wissen #shorts
+
+ERSTER KOMMENTAR (anpinnen)
+Hättest du die Antwort gewusst?
+
+VERLINKEN MIT
+Folge 2: Was liegt unter deinen Füßen?
+
+
+29.12.  8-sprung-aus-41-km.mp4  (15 Sekunden)
+--------------------------------------
+TITEL
+Er sprang aus 41 km Höhe
+
+BESCHREIBUNG
+2014 löste sich Alan Eustace von seinem Ballon und fiel schneller als der Schall. Eine Viertelstunde später stand er wieder auf dem Boden.
+
+Die ganze Reise: "Wo hört die Erde auf?" auf dem Kanal Meter für Meter. Dort stehen auch alle Quellen.
+#rekord #weltraum #wissen #shorts
+
+ERSTER KOMMENTAR (anpinnen)
+Würdest du springen?
+
+VERLINKEN MIT
+Folge 3: Wo hört die Erde auf?
+
+
+30.12.  7-leuchtende-tiefsee.mp4  (17 Sekunden)
+--------------------------------------
+TITEL
+3 von 4 Tieren hier unten leuchten
+
+BESCHREIBUNG
+Ab 1.000 Metern kommt kein Sonnenlicht mehr an. Dunkel ist es trotzdem nicht: Die Tiere machen ihr Licht selbst.
+
+Die ganze Reise: "Wie tief ist das Meer wirklich?" auf dem Kanal Meter für Meter. Dort stehen auch alle Quellen.
+#tiefsee #tiere #wissen #shorts
+
+ERSTER KOMMENTAR (anpinnen)
+Welches Tier ist dein Favorit?
+
+VERLINKEN MIT
+Folge 1: Wie tief ist das Meer wirklich?
+
+
+31.12.  6-tiefstes-loch-der-welt.mp4  (21 Sekunden)
+--------------------------------------
+TITEL
+Das tiefste Loch der Menschheit ist winzig
+
+BESCHREIBUNG
+Gut 12 Kilometer tief, so breit wie ein Teller und trotzdem nicht einmal 0,2 Prozent des Weges zum Erdmittelpunkt.
+
+Die ganze Reise: "Was liegt unter deinen Füßen?" auf dem Kanal Meter für Meter. Dort stehen auch alle Quellen.
+#geologie #erde #wissen #shorts
+
+ERSTER KOMMENTAR (anpinnen)
+Wie tief hättest du geschätzt?
+
+VERLINKEN MIT
+Folge 2: Was liegt unter deinen Füßen?
+
+
+01.01.  4-wasser-kocht-bei-37-grad.mp4  (12 Sekunden)
+--------------------------------------
+TITEL
+Hier kocht Wasser bei 37 °C
+
+BESCHREIBUNG
+In rund 19 Kilometern Höhe ist der Luftdruck so niedrig, dass Wasser schon bei Körpertemperatur siedet. Ohne Druckanzug geht hier nichts mehr.
+
+Die ganze Reise: "Wo hört die Erde auf?" auf dem Kanal Meter für Meter. Dort stehen auch alle Quellen.
+#physik #weltraum #wissen #shorts
+
+ERSTER KOMMENTAR (anpinnen)
+Wusstest du das?
+
+VERLINKEN MIT
+Folge 3: Wo hört die Erde auf?
+
+
+FÜR ALLE
+--------
+- "Nicht speziell für Kinder" auswählen.
+- Stimme, Musik und Geräusche sind mit KI erzeugt (ElevenLabs), die Animationen sind eigene Motion Graphics.
+- Das Ende geht nahtlos in den Anfang über. Deshalb nichts abschneiden und keinen Abspann anhängen.
+- Nach 48 Stunden in YouTube Studio den Wert "Angesehen oder weggewischt" und die Kurve der Zuschauerbindung ansehen. Schick mir davon ein Bildschirmfoto, dann verbessere ich die nächsten Videos gezielt.
