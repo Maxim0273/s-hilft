@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>Meter für Meter: Videos laden</title>
-<meta name="claude:search" content="Produktionsmappe einer YouTube-Reihe: Videos ansehen und in Full HD herunterladen, dazu Thumbnails und Untertitel. Blaue Seite mit einer Karte pro Folge.">
+<meta name="claude:search" content="Produktionsmappe einer YouTube-Reihe: lange Folgen, ein 11-Minuten-Zusammenschnitt und acht Shorts ansehen und herunterladen, dazu Thumbnails und Untertitel. Türkis-blaue Seite mit Videokarten.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;600&display=swap">
 <style>
@@ -10,22 +10,29 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,system
 header{background:linear-gradient(#fbd59a 0 38%,#1f9db4 38%,#0f6d9c);color:#fff;padding:26px max(16px,calc(50% - 560px)) 34px}
 h1{font:700 clamp(40px,8vw,76px)/1 "Barlow Condensed",Impact,sans-serif;margin:0;color:#0b2c3a}
 header p{margin:34px 0 0;max-width:60ch;font-weight:600}
-main{max-width:1120px;margin:auto;padding:28px 16px 60px;display:grid;gap:28px}
-article{background:var(--card);border-radius:14px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
-video{width:100%;aspect-ratio:16/9;display:block;background:#000}
-article>div{padding:22px}h2{font:700 34px/1.05 "Barlow Condensed",Impact,sans-serif;margin:0 0 8px}
+h2{font:700 44px/1.05 "Barlow Condensed",Impact,sans-serif;margin:44px max(16px,calc(50% - 560px)) 16px}
+h3{font:700 32px/1.05 "Barlow Condensed",Impact,sans-serif;margin:0 0 8px}
+section{max-width:1152px;margin:auto;padding:0 16px;display:grid;gap:24px}#s{grid-template-columns:repeat(auto-fill,minmax(230px,1fr));padding-bottom:60px}
+article{background:var(--card);border-radius:14px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}#s article{display:flex;flex-direction:column}
+video{width:100%;aspect-ratio:16/9;display:block;background:#000}#s video{aspect-ratio:9/16}
+article>div{padding:20px}#s h3{font-size:26px}
 button{font:600 18px Barlow,sans-serif;min-height:48px;padding:0 20px;border:0;border-radius:10px;background:#ffae2b;color:#1b1204;cursor:pointer;margin:6px 6px 0 0}
 button.k{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor;font-size:16px}
 button:focus-visible{outline:3px solid var(--sea);outline-offset:3px}.s{min-height:1.6em;font-size:15px;margin:10px 0 0}
-@media(max-width:760px){article{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){#l article{grid-template-columns:minmax(0,1fr)}}@media(max-width:560px){#s{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#s article>div{padding:12px}#s button{padding:0 12px;font-size:16px}}
 </style></head><body>
-<header><h1>Meter für Meter</h1><p>Deine fertigen Folgen in Full HD. Auf „Video herunterladen“ tippen und die Speicherung bestätigen.</p></header>
-<main id="m"></main>
+<header><h1>Meter für Meter</h1><p>Auf „Herunterladen“ tippen und die Speicherung bestätigen. Am zuverlässigsten klappt es am Computer im Browser.</p></header>
+<h2>Lange Videos</h2><section id="l"></section><h2>Shorts</h2><section id="s"></section>
 <script>{
-const F=[{n:1,t:'Wie tief ist das Meer wirklich?',d:'4:45 Minuten, Full HD',f:'wie-tief-ist-das-meer',teile:3,mb:65},
-{n:2,t:'Was liegt unter deinen Füßen?',d:'3:41 Minuten, Full HD',f:'was-liegt-unter-deinen-fuessen',teile:3,mb:60},
-{n:3,t:'Wo hört die Erde auf?',d:'3:12 Minuten, Full HD',f:'wo-hoert-die-erde-auf',teile:2,mb:39}];
-const m=document.getElementById('m');
-for(const e of F){const a=document.createElement('article');a.innerHTML=`<video controls preload="none" playsinline poster="folge-${e.n}.jpg" src="folge-${e.n}.mp4"></video><div><h2></h2><p></p><button data-x="mp4">Video herunterladen</button><br><button class="k" data-x="jpg">Thumbnail</button><button class="k" data-x="srt">Untertitel</button><p class="s" role="status"></p></div>`;a.querySelector('h2').textContent='Folge '+e.n+': '+e.t;a.querySelector('p').textContent=e.d+', '+e.mb+' MB';const s=a.querySelector('.s');
-a.addEventListener('click',async v=>{const x=v.target.dataset?.x;if(!x)return;try{const q=x==='mp4'?Array.from({length:e.teile},(_,i)=>`folge-${e.n}-hd-${i}.${i?"bin":"mp4"}`):[`folge-${e.n}.${x==='srt'?'srt.txt':x}`],t=[];for(const [i,u] of q.entries()){s.textContent=q.length>1?`Lädt Teil ${i+1} von ${q.length} …`:'Wird geladen …';const r=await fetch(u);if(!r.ok)throw{code:'http '+r.status};t.push(await r.arrayBuffer())}const b=new Blob(t,{type:x==='mp4'?'video/mp4':x==='jpg'?'image/jpeg':'text/plain'});const d=await window.claude?.use('downloads');if(!d){s.textContent='In dieser Ansicht geht Speichern nicht. Öffne die Seite im Browser am Computer.';return}s.textContent='Bitte die Speicherung bestätigen.';await d.save({filename:e.f+(x==='srt'?'-untertitel.txt':'.'+x),data:b});s.textContent=x==='srt'?'Gespeichert. Für YouTube die Endung .txt in .srt ändern.':'Gespeichert.'}catch(q){s.textContent=q.code==='declined'?'Speichern abgebrochen.':'Das hat nicht geklappt ('+(q.code||q.message)+').'}});m.append(a)}
+const parts=(k,n)=>Array.from({length:n},(_,i)=>`${k}-hd-${i}.${i?'bin':'mp4'}`);
+const L=[
+{t:'Folge 1: Wie tief ist das Meer wirklich?',d:'4:45 Minuten, 65 MB',f:'wie-tief-ist-das-meer',k:'folge-1',p:parts('folge-1',3),u:1},
+{t:'Folge 2: Was liegt unter deinen Füßen?',d:'3:41 Minuten, 60 MB',f:'was-liegt-unter-deinen-fuessen',k:'folge-2',p:parts('folge-2',3),u:1},
+{t:'Folge 3: Wo hört die Erde auf?',d:'3:12 Minuten, 39 MB',f:'wo-hoert-die-erde-auf',k:'folge-3',p:parts('folge-3',2),u:1},
+{t:'Alle drei Reisen in einem Video',d:'11:02 Minuten, 160 MB. Vorschau erst nach dem Herunterladen.',f:'alle-drei-reisen',k:'lang',p:parts('lang',8),nv:1}];
+const S=[['Das liegt am tiefsten Punkt','0:43','1-was-liegt-am-tiefsten-punkt'],['Der Teufelswurm','0:18','2-teufelswurm'],['Hier wiegst du 0 kg','0:38','3-hier-wiegst-du-nichts'],['Hier kocht Wasser bei 37 °C','0:13','4-wasser-kocht-bei-37-grad'],['Noch nie die Atmosphäre verlassen','0:22','5-niemand-hat-die-atmosphaere-verlassen'],['Das tiefste Loch der Menschheit','0:22','6-tiefstes-loch-der-welt'],['3 von 4 Tieren leuchten','0:22','7-leuchtende-tiefsee'],['Sprung aus 41 km Höhe','0:16','8-sprung-aus-41-km']].map(([t,d,f],i)=>({t,d,f,k:'short-'+(i+1),p:[`short-${i+1}.mp4`],short:1}));
+const add=(box,e)=>{const a=document.createElement('article');a.innerHTML=(e.nv?`<img src="${e.k}.jpg" alt="" style="width:100%;height:100%;object-fit:cover;display:block">`:`<video controls preload="none" playsinline poster="${e.k}.jpg" src="${e.k}.mp4"></video>`)+`<div><h3></h3><p style="margin:0"></p><button data-x="mp4">${e.short?'Herunterladen':'Video herunterladen'}</button>`+(e.u?`<br><button class="k" data-x="jpg">Thumbnail</button><button class="k" data-x="srt">Untertitel</button>`:'')+`<p class="s" role="status"></p></div>`;
+a.querySelector('h3').textContent=e.t;a.querySelector('p').textContent=e.d;const s=a.querySelector('.s');
+a.addEventListener('click',async v=>{const x=v.target.dataset?.x;if(!x)return;try{const q=x==='mp4'?e.p:[`${e.k}.${x==='srt'?'srt.txt':x}`],t=[];for(const [i,u] of q.entries()){s.textContent=q.length>1?`Lädt Teil ${i+1} von ${q.length} …`:'Wird geladen …';const r=await fetch(u);if(!r.ok)throw{code:'http '+r.status};t.push(await r.arrayBuffer())}const b=new Blob(t,{type:x==='mp4'?'video/mp4':x==='jpg'?'image/jpeg':'text/plain'});const d=await window.claude?.use('downloads');if(!d){s.textContent='In dieser Ansicht geht Speichern nicht. Öffne die Seite im Browser am Computer.';return}s.textContent='Bitte die Speicherung bestätigen.';await d.save({filename:e.f+(x==='srt'?'-untertitel.txt':'.'+x),data:b});s.textContent=x==='srt'?'Gespeichert. Für YouTube die Endung .txt in .srt ändern.':'Gespeichert.'}catch(q){s.textContent=q.code==='declined'?'Speichern abgebrochen.':'Das hat nicht geklappt ('+(q.code||q.message)+').'}});box.append(a)};
+L.forEach(e=>add(document.getElementById('l'),e));S.forEach(e=>add(document.getElementById('s'),e));
 }</script></body></html>

@@ -1,0 +1,23 @@
+FOLGE 4: WAS, WENN DIE SONNE MORGEN VERSCHWINDET?  Fakten und Quellen
+
+Lichtlaufzeit 8 min 20 s: Universe Today, https://www.universetoday.com/articles/how-long-does-it-take-sunlight-to-reach-the-earth
+Schwerkraft breitet sich mit Lichtgeschwindigkeit aus: LIGO/Virgo 2017, https://arxiv.org/abs/1710.05834v2
+Bahngeschwindigkeit 107.000 km/h: https://space.com/33527-how-fast-is-earth-moving.html
+Abkühlung (Schätzung David Stevenson, Caltech) und Pflanzen: https://www.scienceabc.com/nature/universe/what-happen-sun-suddenly-disappeared-earth-life-light-night-dark-moon und https://www.worldatlas.com/space/what-would-happen-if-the-sun-disappeared.html
+Getreidevorräte rund 32 % des Jahresverbrauchs, umgerechnet knapp 4 Monate: FAO, https://www.fao.org/worldfoodsituation/csdb
+Erdwärme in Island, rund 90 %: Orkustofnun, https://orkustofnun.is/en/natural_resources/district_heating
+U-Boote, begrenzt durch Lebensmittel: US Navy, https://www.navsup.navy.mil/Viper-Home/NNPO
+Einzelgänger-Planeten: NASA, https://science.nasa.gov/mission/roman-space-telescope/rogue-planets/
+Leben unter Eis ohne Stern: Abbot und Switzer 2011, https://arxiv.org/abs/1102.1108
+Heiße Quellen 1977: WHOI, https://www.whoi.edu/multimedia/the-discovery-of-hydrothermal-vents/
+Restlaufzeit der Sonne: NASA, https://science.nasa.gov/sun/facts
+Sonnenenergie einer Stunde: https://www.freeingenergy.com/the-earth-gets-more-solar-energy-in-one-hour-than-the-entire-world-uses-in-a-year/
+
+Selbst berechnet
+Mond erlischt 2,6 s nach der Sonne (zweimal 384.400 km bei Lichtgeschwindigkeit)
+Jupiter leuchtet am Himmel noch 78 bis 95 Minuten nach dem Verschwinden weiter
+Gefrorene Luft rund 10 m hoch (10,3 t Luft je Quadratmeter, Dichte rund 1 t je Kubikmeter)
+Nächster Stern in rund 42.700 Jahren (4,24 Lichtjahre bei 29,8 km/s)
+
+Unsicher
+Wie schnell die Erde abkühlt, ist eine Schätzung. Quellen im Netz widersprechen sich teilweise.
